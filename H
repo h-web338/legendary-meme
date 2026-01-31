@@ -1,0 +1,32 @@
+[
+  {
+    "id": "2048",
+    "title": "2048",
+    "thumbnail": "https://play-lh.googleusercontent.com/97_Gv3S-9TMTpZpS6S8S7S9",
+    "url": "https://play2048.co/"
+  },
+  {
+    "id": "hextris",
+    "title": "Hextris",
+    "thumbnail": "https://hextris.io/images/icon.png",
+    "url": "https://hextris.io/"
+  },
+  {
+    "id": "doodle-jump",
+    "title": "Doodle Jump",
+    "thumbnail": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rbe.png",
+    "url": "https://doodle-jump.io/"
+  },
+  {
+    "id": "snake",
+    "title": "Classic Snake",
+    "thumbnail": "https://static.googleusercontent.com/media/www.google.com/en//logos/2010/pacman10-i.png",
+    "url": "https://www.google.com/logos/2010/pacman10-i.png"
+  },
+  {
+    "id": "geometry-dash",
+    "title": "Geometry Dash Lite",
+    "thumbnail": "https://via.placeholder.com/150/222/FFF?text=GD",
+    "url": "https://geometry-dash.io/"
+  }
+]
